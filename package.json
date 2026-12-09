@@ -5,7 +5,7 @@
   "main": "dist/index.js",
   "scripts": {
     "build": "tsc && chmod +x dist/index.js",
-    "prepublishOnly": "npm run build",
+    "prepack": "npm run build",
     "start": "node dist/index.js"
   },
   "keywords": [
@@ -39,7 +39,10 @@
   "engines": {
     "node": ">=18"
   },
-  "mcpName": "com.mcpverdict/mcpverdict",
+  "publishConfig": {
+    "access": "public"
+  },
+  "mcpName": "io.github.Dhoomlegeche/mcpverdict-mcp",
   "repository": {
     "type": "git",
     "url": "git+https://github.com/Dhoomlegeche/mcpverdict-mcp.git"

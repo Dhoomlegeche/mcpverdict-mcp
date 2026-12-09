@@ -1,6 +1,6 @@
 # MCP Verdict MCP Server
 
-[![npm](https://img.shields.io/npm/v/mcpverdict-mcp)](https://www.npmjs.com/package/mcpverdict-mcp) [![License: MIT](https://img.shields.io/badge/license-MIT-blue)](LICENSE) [![Install in Cursor](https://cursor.com/deeplink/mcp-install-dark.svg)](https://cursor.com/en/install-mcp?name=mcpverdict&config=eyJjb21tYW5kIjoibnB4IiwiYXJncyI6WyIteSIsIm1jcHZlcmRpY3QtbWNwIl19)
+[![Dhoomlegeche/mcpverdict-mcp MCP server](https://glama.ai/mcp/servers/Dhoomlegeche/mcpverdict-mcp/badges/score.svg)](https://glama.ai/mcp/servers/Dhoomlegeche/mcpverdict-mcp) [![npm](https://img.shields.io/npm/v/mcpverdict-mcp)](https://www.npmjs.com/package/mcpverdict-mcp) [![License: MIT](https://img.shields.io/badge/license-MIT-blue)](LICENSE) [![Install in Cursor](https://cursor.com/deeplink/mcp-install-dark.svg)](https://cursor.com/en/install-mcp?name=mcpverdict&config=eyJjb21tYW5kIjoibnB4IiwiYXJncyI6WyIteSIsIm1jcHZlcmRpY3QtbWNwIl19)
 
 Ask your AI assistant which MCP server to use, and get an answer that comes from an evaluation instead of a guess.
 
